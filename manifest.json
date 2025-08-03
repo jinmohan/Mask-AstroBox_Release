@@ -1,0 +1,23 @@
+{
+    "item": {
+        "name": "面具",
+        "description": "为在学校使用智能手表打造的第三方快应用-面具",
+        "preview": [
+            "maskPreview.png"
+        ],
+        "icon": "icon.png",
+        "source_url": "https://github.com/jinmohan/Mask-AstroBox_Release",
+        "author": [
+            {
+                "name": "Matrixfive",
+                "author_url": "https://github.com/jinmohan"
+            }
+        ]
+    },
+    "downloads": {
+        "n66": {
+            "version": "1.0",
+            "file_name": "mask-tyb4-mi9.rpk"
+        }
+    }
+}
